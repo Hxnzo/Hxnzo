@@ -1,7 +1,7 @@
 <div align="center">
 <!--   <img width="35" src="https://github.com/1999AZZAR/1999AZZAR/blob/main/resources/img/waving.gif"> -->
   <h1 align="center">Hello, I'm Hanzalah Patel</h1>
-  <h4 align="center">A Fourth Year Software Engineering student at Ontario Tech University.</h4>
+  <h4 align="center">I am a Software Engineering Graduate from Ontario Tech University.</h4>
 </div>
 
 <picture>
